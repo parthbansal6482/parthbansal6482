@@ -140,8 +140,8 @@ Agentic analytics that turns raw e-commerce data into **actionable reports**.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=parthbansal6482&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parthbansal6482&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Top languages" />
+<img src="https://github-readme-stats.shion.dev/api?username=parthbansal6482&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=parthbansal6482&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Top languages" />
 
 <br/><br/>
 
